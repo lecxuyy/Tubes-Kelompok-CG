@@ -28,4 +28,3 @@ Cukup buka file `index.html` langsung di browser yang mendukung WebGL 2. Tidak p
 - `vendor/` — library Three.js r169 beserta lisensinya.
 - `assets/` — aset foto untuk bingkai di rak buku.
 
-p

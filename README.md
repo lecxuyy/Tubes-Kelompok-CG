@@ -27,4 +27,3 @@ Cukup buka file `index.html` langsung di browser yang mendukung WebGL 2. Tidak p
 - `room.js` — pembuatan ruangan 3D, objek, tekstur, dan pencahayaan.
 - `vendor/` — library Three.js r169 beserta lisensinya.
 - `assets/` — aset foto untuk bingkai di rak buku.
-- `laporan/` — file gambar pendukung untuk laporan.

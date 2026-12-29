@@ -1,0 +1,186 @@
+@media (max-height: 750px) and (min-width: 801px) {
+  :root {
+    --header: 61px;
+  }
+
+  #viewport {
+    --bottom: 80px;
+  }
+
+  .camera {
+    gap: 7px;
+  }
+
+  .tabs button,
+  .photos button {
+    height: 45px;
+  }
+
+  .controls {
+    padding: 14px 19px;
+  }
+
+  .separator {
+    margin: 14px 0;
+  }
+
+  .field,
+  .axis {
+    margin-top: 8px;
+  }
+
+  .reset {
+    margin-top: 13px;
+  }
+}
+
+@media (max-width: 970px) {
+  .hint {
+    gap: 10px;
+    font-size: 11px;
+  }
+
+  .toolbar .segment button {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  :root {
+    --gap: 15px;
+    --header: 60px;
+  }
+
+  body {
+    overflow: auto;
+  }
+
+  header {
+    padding: 0 12px;
+  }
+
+  .brand {
+    gap: 6px;
+  }
+
+  .brand svg {
+    width: 25px;
+  }
+
+  strong {
+    font-size: 19px;
+  }
+
+  h1 {
+    font-size: 14px;
+    padding-left: 12px;
+    margin-left: 12px;
+  }
+
+  .actions {
+    gap: 2px;
+  }
+
+  .mode {
+    margin: 0;
+    padding: 2px;
+  }
+
+  .mode button {
+    padding: 0 9px;
+  }
+
+  main {
+    flex-direction: column;
+    height: auto;
+    min-height: calc(100% - var(--header));
+    background-attachment: fixed;
+  }
+
+  #viewport {
+    flex: none;
+    width: 100%;
+    height: clamp(330px, 56dvh, 640px);
+    --bottom: 62px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: radial-gradient(ellipse at 50% 44%, #343151, #14151e 79%);
+  }
+
+  body.day #viewport {
+    background: radial-gradient(ellipse at 50% 44%, #586984, #1a2030 85%);
+  }
+
+  aside {
+    width: min(94%, 520px);
+    max-height: none;
+    margin: 4px auto 25px;
+  }
+
+  .tabs button {
+    height: 44px;
+  }
+
+  .controls {
+    padding: 15px 20px;
+  }
+
+  .hint {
+    display: none;
+  }
+
+  .toolbar {
+    padding: 4px;
+  }
+
+  .toolbar button {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .toolbar .segment button {
+    padding: 0 8px;
+  }
+
+  .zoom {
+    gap: 0;
+    margin-left: 3px;
+    padding-left: 3px;
+  }
+
+  .zoom .icon {
+    width: 31px;
+  }
+
+  .separator {
+    margin: 13px 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .actions .mode span,
+  h1 {
+    display: none;
+  }
+
+  .actions .icon {
+    width: 32px;
+  }
+
+  .toolbar svg {
+    width: 16px;
+  }
+}
+
+@media (max-width: 372px) {
+  .toolbar .segment svg {
+    display: none;
+  }
+}
+
+@media (max-height: 520px) and (max-width: 800px) {
+  #viewport {
+    position: relative;
+  }
+}

@@ -18,7 +18,7 @@ Cukup buka file `index.html` langsung di browser yang mendukung WebGL 2. Tidak p
 
 - **Kamera:** klik dan geser untuk memutar sudut pandang (*orbit*), scroll untuk *zoom*, atau pilih preset kamera (Perspektif, Depan, Atas).
 - **Edit Objek:** klik objek langsung di ruangan atau pilih dari daftar di tab **Objek** untuk geser posisi (X, Y, Z), putar rotasi, dan ubah skala.
-- **Pencahayaan:** tersedia mode **Siang** dan **Malam**, serta pengaturan intensitas, warna, dan efek glow LED di tab **Cahaya**.
+- **Pencahayaan:** tersedia mode *Siang* dan *Malam*, serta pengaturan intensitas, warna, dan efek glow LED di tab *Cahaya*.
 - **Reset:** semua perubahan posisi objek dan lampu akan kembali ke awal kalau halaman di-refresh.
 
 ## Struktur Folder
